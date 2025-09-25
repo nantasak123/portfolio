@@ -1,0 +1,83 @@
+.contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10%;
+}
+.contact-contain{
+    width: 60%;
+    text-align: center;
+    box-shadow: 0px 0px 20px 0 #00000011;
+
+}
+.contact-contain>h2{
+    font-size: 40px;
+    font-weight: 500;
+    color: white;
+    background-color: salmon;
+}
+/* contact box */
+.contact-box{
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+/* contact line  */
+.contact-line-row-1{
+    height: 40%;
+    border: 1.5px solid #8e8e8e35;
+    position: absolute;
+    top: 5%;
+    left: 50%;
+     z-index: -20;
+}
+.contact-line-row-2{
+    height: 40%;
+    border: 1.5px solid #8e8e8e35;
+    position: absolute;
+    bottom: 5%;
+    left: 50%;
+     z-index: -20;
+}
+.contact-line-colum-1{
+    width: 40%;
+    border: 1.5px solid #8e8e8e35;
+    position: absolute;
+    top: 50%;
+    left: 5%;
+     z-index: -20;
+}
+.contact-line-colum-2{
+    width: 40%;
+    border: 1.5px solid #8e8e8e35;
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    z-index: -20;
+}
+/* contact card */
+.contact-card{
+    width: 50%;
+    padding: 50px;
+    display: inline-block;
+    text-decoration: none;
+}
+.contact-card>img{
+    width: 50px;
+    aspect-ratio: 1/1;
+}
+.contact-card>h3{
+    font-size: 30px;
+    font-weight: 500;
+    color: salmon;
+}
+.contact-card>p{
+    font-size: 18px;
+    font-weight: 500;
+    color: #fa8072bd;
+}
+/* hover style*/
+.contact-card:hover>img{
+    scale: 1.2;
+    transition: all .4s ease;
+}

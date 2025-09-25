@@ -1,0 +1,17 @@
+.nav-bar{
+    display: flex;
+    width: 100%;
+    justify-content: end;
+}
+
+.nav-bar-list{
+    max-width: 300px;
+    width: 30%;
+    min-width: 150px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.nav-link{
+    color: black;
+    text-decoration: none;
+}
