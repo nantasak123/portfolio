@@ -68,3 +68,8 @@
     scale: 1.2;
     transition: all .5s;
 }
+@media (max-width:600px){
+    .works{
+        text-align: center;
+    }
+}

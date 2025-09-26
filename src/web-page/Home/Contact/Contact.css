@@ -81,3 +81,24 @@
     scale: 1.2;
     transition: all .4s ease;
 }
+@media (max-width:600px){
+    .contact-contain{
+        width: 100%;
+    }
+    .contact-line-row-1,
+    .contact-line-row-2,
+    .contact-line-colum-1,
+    .contact-line-colum-2{
+        display: none;
+    }
+    .contact-box{
+        margin-top: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .contact-card{
+        width: 100%;
+        border-bottom: 1.5px solid #8e8e8e35;
+    }
+}

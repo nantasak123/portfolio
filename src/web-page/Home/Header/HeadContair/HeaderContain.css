@@ -44,3 +44,20 @@
     border-radius: 50%;
     box-shadow: -10px 10px 0px 10px aquamarine;
 }
+@media (max-width:600px){
+    .header-contain{
+        flex-direction: column;
+        gap: 50px;
+        text-align: center;
+    }
+    .header-contain-2{
+        order: 1;
+    }
+    .header-contain-1{
+        order: 2;
+        align-items: center;
+    }
+    .header-contain-1>h1{
+        font-size: 30px;
+    }
+}
