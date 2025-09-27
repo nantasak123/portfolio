@@ -72,7 +72,20 @@
     .works{
         text-align: center;
     }
-    .works-card{
-        width: 100%;
+    .works-contain{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
     }
+    .works-card{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        width: fit-content;
+    }
+    .works-card:hover>img{
+    scale: 1.1;
+}
 }
