@@ -84,6 +84,7 @@
         align-items: center;
         gap: 20px;
         width: 80%;
+        margin: 0;
     }
     .works-card:hover>img{
     scale: 1.1;
