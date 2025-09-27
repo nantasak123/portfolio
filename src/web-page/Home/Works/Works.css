@@ -72,4 +72,7 @@
     .works{
         text-align: center;
     }
+    .works-card{
+        width: 100%;
+    }
 }
