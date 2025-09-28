@@ -9,11 +9,13 @@ import phone from "../../../assets/Home/Contact/phone.svg"
 
 function contactCard(item){
     return(
-        <a target="_blank" href={item.link} className="contact-card">
-            <img src={item.image} alt="" />
+        <div  className="contact-card">
+            <a target="_blank" href={item.link}>
+                <img src={item.image} alt="" />
+            </a>
             <h3>{item.media}</h3>
             <p>{item.contact}</p>
-        </a>
+        </div>
     )
 }
 
@@ -32,10 +34,10 @@ function Contact(){
             link:"https://www.google.com/"
         },
         {
-            media:"LinkIn",
+            media:"LinkedIn",
             contact:"Nantasak Chaikhwan",
             image:linkIn,
-            link:""
+            link:"https://linkedin.com/in/nantasak"
         },
         {
             media:"Phone Number",
